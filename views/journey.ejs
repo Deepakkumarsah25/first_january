@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Eternal Love - New Year Magic</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&family=Great+Vibes&family=Sacramento&family=Playfair+Display:wght@700&family=Cinzel:wght@700&family=Parisienne&family=Amatic+SC:wght@700&family=WindSong:wght@500&family=Rouge+Script&family=Mr+De+Haviland&family=Qwitcher+Grypen:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/journey.css">
+</head>
+
+<body>
+    <!-- Stars Background -->
+    <div class="stars" id="stars"></div>
+
+    <!-- Audio Element for Background Music -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="/songs/songs.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Eternal Love 2026</a>
+
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="/" class="nav-link" data-route="home">
+                        <i class="fas fa-home nav-icon"></i>
+                        Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/journey" class="nav-link active" data-route="journey">
+                        <i class="fas fa-heart nav-icon"></i>
+                        Our Journey
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/gift" class="nav-link" data-route="gift">
+                        <i class="fas fa-gift nav-icon"></i>
+                        Your Gift
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/memories" class="nav-link" data-route="memories">
+                        <i class="fas fa-images nav-icon"></i>
+                        Memories
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/promise" class="nav-link" data-route="promise">
+                        <i class="fas fa-star nav-icon"></i>
+                        feedback
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Our Journey Section -->
+    <section id="journey" class="route-section active journey-section">
+        <!-- Animated Hearts Background -->
+        <div class="journey-hearts" id="journeyHearts"></div>
+
+        <!-- Journey Title -->
+        <div class="journey-title-container">
+            <h1 class="journey-main-title">Our Beautiful Journey</h1>
+            <h2 class="journey-subtitle">Two Hearts, One Path</h2>
+
+            <div class="heart-divider">
+                <div class="heart-divider-line"></div>
+                <div class="heart-divider-icon">❤</div>
+                <div class="heart-divider-line"></div>
+            </div>
+
+            <p style="font-size: 1.3rem; max-width: 800px; margin: 0 auto; color: #ccccff;">
+                Watch as our paths cross and intertwine, just like our lives have become one beautiful story.
+            </p>
+        </div>
+
+        <!-- Photo Cards Container -->
+        <div class="cards-container">
+            Center Heart
+            <div class="center-heart" id="centerHeart">
+                <i class="fas fa-heart"></i>
+            </div>
+
+            <!-- My Photo Card -->
+            <div class="photo-card card-me" id="cardMe">
+
+                <img src="/assets/img2.jpeg" alt="My Photo" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Me</h3>
+                    <p class="card-subtitle">The one who found heaven in your eyes</p>
+                </div>
+            </div> -->
+
+            <!-- Your Photo Card -->
+            <div class="photo-card card-you" id="cardYou">
+
+                <img src="/assets/img1.jpeg" alt="Your Photo" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">You</h3>
+                    <p class="card-subtitle">My forever and always</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Memory Timeline -->
+        <div class="timeline-container">
+            <h2
+                style="text-align: center; font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: #ffcc00; margin-bottom: 60px;">
+                Our Love Timeline
+            </h2>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-marker">
+                    <i class="fas fa-star"></i>
+                    <div class="timeline-content">
+                        <h4>First Meeting</h4>
+                        <p>The day our eyes met and my world changed forever. I knew right then you were special.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-marker">
+                    <i class="fas fa-heart"></i>
+                    <div class="timeline-content">
+                        <h4>First Date</h4>
+                        <p>That magical evening when we talked for hours and I fell completely in love with your smile.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-marker">
+                    <i class="fas fa-kiss-wink-heart"></i>
+                    <div class="timeline-content">
+                        <h4>First "I Love You"</h4>
+                        <p>The moment our hearts spoke the same language and we knew this was forever.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-marker">
+                    <i class="fas fa-ring"></i>
+                    <div class="timeline-content">
+                        <h4>Future Dreams</h4>
+                        <p>All the beautiful moments we'll share together in the years to come.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="controls-container">
+            <button class="control-btn start-crossing-btn" id="startCrossingBtn">
+                <i class="fas fa-play-circle"></i>
+                Start Cards Crossing
+            </button>
+
+            <button class="control-btn stop-crossing-btn" id="stopCrossingBtn">
+                <i class="fas fa-pause-circle"></i>
+                Stop Cards Crossing
+            </button>
+
+            <button class="control-btn music-toggle-btn" id="musicToggleBtn">
+                <i class="fas fa-music"></i>
+                Play Love Music
+            </button>
+        </div>
+
+        <!-- Music Player -->
+        <div class="music-player" id="musicPlayer">
+            <div class="player-header">
+                <h3 class="player-title">Our Love Song</h3>
+                <button class="close-player" id="closePlayer">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="player-controls">
+                <button class="player-btn" id="playBtn">
+                    <i class="fas fa-play"></i>
+                </button>
+
+                <button class="player-btn" id="pauseBtn">
+                    <i class="fas fa-pause"></i>
+                </button>
+
+                <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="50">
+
+                <div style="color: #ff66cc; font-weight: 600; font-size: 0.9rem;">
+                    Volume
+                </div>
+            </div>
+
+            <div style="margin-top: 15px; color: #ccccff; font-size: 0.9rem; text-align: center;">
+                "Romantic Love Music" - Our theme song
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Creative Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Our Love Story</h3>
+                <p style="color: #ccccff; line-height: 1.8; font-size: 1.1rem; margin-bottom: 20px;">
+                    Every moment with you is a beautiful memory etched in my heart. This digital love letter is just a
+                    small token of my infinite affection for you.
+                </p>
+                <div class="love-meter">
+                    <div class="love-fill" id="loveFill"></div>
+                </div>
+                <p
+                    style="color: #ffcc00; font-family: 'Dancing Script', cursive; font-size: 1.5rem; text-align: center;">
+                    Love Level: Infinite
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Love Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="/" data-route="home"><i class="fas fa-heartbeat"></i> Home & Love Letter</a></li>
+                    <li><a href="/journey" data-route="journey"><i class="fas fa-road"></i> Our Journey Together</a>
+                    </li>
+                    <li><a href="/gift" data-route="gift"><i class="fas fa-gift"></i> Your Special Gift</a></li>
+                    <li><a href="/memories" data-route="memories"><i class="fas fa-camera-retro"></i> Precious
+                            Memories</a></li>
+                    <li><a href="/promise" data-route="promise"><i class="fas fa-hand-holding-heart"></i> Feedback</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Connect Our Hearts</h3>
+                <div class="footer-social">
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-heart"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-music"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-video"></i>
+                    </a>
+                </div>
+
+                <div class="countdown-container">
+                    <div class="countdown-title">Our Next Anniversary</div>
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="days">365</div>
+                            <div class="countdown-label">Days</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="hours">23</div>
+                            <div class="countdown-label">Hours</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="minutes">59</div>
+                            <div class="countdown-label">Minutes</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="seconds">59</div>
+                            <div class="countdown-label">Seconds</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p style="font-size: 1.3rem; margin-bottom: 20px;">
+                Created with <span class="footer-heart">❤</span> for the most special person in my life
+            </p>
+            <p style="margin-bottom: 20px; font-size: 1.1rem; color: #ccccff;">
+                Happy New Year 2024! May our love continue to blossom like eternal roses.
+            </p>
+            <div style="margin-top: 30px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p style="color: #9999ff; font-size: 1rem;">
+                    © 2026 Eternal Love Journey. All rights reserved.<br>
+                    Made with magic, love, and infinite affection
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const starsContainer = document.getElementById('stars');
+        const journeyHearts = document.getElementById('journeyHearts');
+        const cardMe = document.getElementById('cardMe');
+        const cardYou = document.getElementById('cardYou');
+        const centerHeart = document.getElementById('centerHeart');
+        const startCrossingBtn = document.getElementById('startCrossingBtn');
+        const stopCrossingBtn = document.getElementById('stopCrossingBtn');
+        const musicToggleBtn = document.getElementById('musicToggleBtn');
+        const backgroundMusic = document.getElementById('backgroundMusic');
+        const musicPlayer = document.getElementById('musicPlayer');
+        const closePlayer = document.getElementById('closePlayer');
+        const playBtn = document.getElementById('playBtn');
+        const pauseBtn = document.getElementById('pauseBtn');
+        const volumeSlider = document.getElementById('volumeSlider');
+        const loveFill = document.getElementById('loveFill');
+        const countdownDays = document.getElementById('days');
+        const countdownHours = document.getElementById('hours');
+        const countdownMinutes = document.getElementById('minutes');
+        const countdownSeconds = document.getElementById('seconds');
+
+        // State Variables
+        let isCrossing = false;
+        let isMusicPlaying = false;
+        let isMusicPlayerVisible = false;
+
+        // Create stars background
+        function createStars() {
+            const starCount = 300;
+
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+
+                const size = Math.random() * 3;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const opacity = 0.2 + Math.random() * 0.8;
+                const twinkleDelay = Math.random() * 5;
+
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                star.style.left = `${left}%`;
+                star.style.top = `${top}%`;
+                star.style.opacity = opacity;
+                star.style.animationDelay = `${twinkleDelay}s`;
+
+                starsContainer.appendChild(star);
+            }
+        }
+
+        // Create floating hearts for journey section
+        function createJourneyHearts() {
+            const heartCount = 80;
+            const hearts = ['❤', '💖', '💕', '💗', '💓', '💞', '💘', '💝'];
+
+            for (let i = 0; i < heartCount; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.classList.add('journey-heart');
+                    heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+
+                    const size = 20 + Math.random() * 40;
+                    const left = Math.random() * 100;
+                    const duration = 15 + Math.random() * 20;
+                    const delay = Math.random() * 5;
+                    const color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+
+                    heart.style.left = `${left}%`;
+                    heart.style.fontSize = `${size}px`;
+                    heart.style.color = color;
+                    heart.style.animationDelay = `${delay}s`;
+                    heart.style.animationDuration = `${duration}s`;
+
+                    journeyHearts.appendChild(heart);
+
+                    // Remove heart after animation
+                    setTimeout(() => {
+                        if (heart.parentNode) {
+                            heart.remove();
+                        }
+                    }, (duration + delay) * 1000);
+                }, i * 500);
+            }
+        }
+
+        // Start cards crossing animation
+        function startCrossing() {
+            if (!isCrossing) {
+                cardMe.classList.add('crossing');
+                cardYou.classList.add('crossing');
+                isCrossing = true;
+
+                startCrossingBtn.innerHTML = '<i class="fas fa-sync-alt"></i> Crossing...';
+                startCrossingBtn.style.background = 'linear-gradient(135deg, #ff6600, #ffcc00)';
+
+                // Create heart burst from center
+                createHeartBurst(15,
+                    centerHeart.getBoundingClientRect().left + centerHeart.offsetWidth / 2,
+                    centerHeart.getBoundingClientRect().top + centerHeart.offsetHeight / 2
+                );
+            }
+        }
+
+        // Stop cards crossing animation
+        function stopCrossing() {
+            if (isCrossing) {
+                cardMe.classList.remove('crossing');
+                cardYou.classList.remove('crossing');
+                isCrossing = false;
+
+                startCrossingBtn.innerHTML = '<i class="fas fa-play-circle"></i> Start Cards Crossing';
+                startCrossingBtn.style.background = 'linear-gradient(135deg, #ff0066, #ff6600)';
+            }
+        }
+
+        // Toggle music player visibility
+        function toggleMusicPlayer() {
+            if (!isMusicPlayerVisible) {
+                musicPlayer.classList.add('show');
+                isMusicPlayerVisible = true;
+                musicToggleBtn.innerHTML = '<i class="fas fa-volume-up"></i> Hide Music Player';
+            } else {
+                musicPlayer.classList.remove('show');
+                isMusicPlayerVisible = false;
+                musicToggleBtn.innerHTML = '<i class="fas fa-music"></i> Show Music Player';
+            }
+        }
+
+        // Play background music
+        function playMusic() {
+            if (!isMusicPlaying) {
+                // Set volume before playing
+                backgroundMusic.volume = volumeSlider.value / 100;
+
+                backgroundMusic.play().then(() => {
+                    isMusicPlaying = true;
+                    musicToggleBtn.innerHTML = '<i class="fas fa-pause"></i> Pause Music';
+                    playBtn.innerHTML = '<i class="fas fa-pause"></i>';
+
+                    // Show music player if hidden
+                    if (!isMusicPlayerVisible) {
+                        toggleMusicPlayer();
+                    }
+                }).catch(error => {
+                    console.log("Autoplay prevented. User interaction required.");
+                    // Show alert only once
+                    if (!sessionStorage.getItem('musicAlertShown')) {
+                        alert("Click the Play button in the music player to start the love song!");
+                        sessionStorage.setItem('musicAlertShown', 'true');
+                    }
+                });
+            }
+        }
+
+        // Pause background music
+        function pauseMusic() {
+            if (isMusicPlaying) {
+                backgroundMusic.pause();
+                isMusicPlaying = false;
+                musicToggleBtn.innerHTML = '<i class="fas fa-music"></i> Play Love Music';
+                playBtn.innerHTML = '<i class="fas fa-play"></i>';
+            }
+        }
+
+       function updateVolume() {
+    backgroundMusic.volume = volumeSlider.value / 100;
+}
+
+
+        // Create heart burst animation
+        function createHeartBurst(count, originX, originY) {
+            const hearts = ['❤', '💖', '💕', '💗', '💓', '💞'];
+
+            for (let i = 0; i < count; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                    heart.style.position = 'absolute';
+                    heart.style.left = `${originX}px`;
+                    heart.style.top = `${originY}px`;
+                    heart.style.fontSize = `${20 + Math.random() * 30}px`;
+                    heart.style.color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+                    heart.style.pointerEvents = 'none';
+                    heart.style.zIndex = '1000';
+                    heart.style.opacity = '0.8';
+                    heart.style.textShadow = '0 0 10px currentColor';
+
+                    document.body.appendChild(heart);
+
+                    // Random movement
+                    const angle = Math.random() * Math.PI * 2;
+                    const distance = 100 + Math.random() * 200;
+                    const duration = 1000 + Math.random() * 1000;
+
+                    const animation = heart.animate([
+                        {
+                            transform: 'translate(0, 0) scale(1)',
+                            opacity: 0.8
+                        },
+                        {
+                            transform: `translate(${Math.cos(angle) * distance}px, ${Math.sin(angle) * distance}px) scale(1.5)`,
+                            opacity: 0
+                        }
+                    ], {
+                        duration: duration,
+                        easing: 'cubic-bezier(0.215, 0.610, 0.355, 1)'
+                    });
+
+                    animation.onfinish = () => heart.remove();
+                }, i * 50);
+            }
+        }
+
+        // Animate love meter
+        function animateLoveMeter() {
+            let width = 95;
+            const interval = setInterval(() => {
+                width = width === 95 ? 100 : 95;
+                loveFill.style.width = `${width}%`;
+            }, 2000);
+        }
+
+        // Update countdown timer
+        function updateCountdown() {
+            const now = new Date();
+            const nextAnniversary = new Date(now.getFullYear() + 1, 0, 1);
+
+            const diff = nextAnniversary - now;
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            countdownDays.textContent = days.toString().padStart(2, '0');
+            countdownHours.textContent = hours.toString().padStart(2, '0');
+            countdownMinutes.textContent = minutes.toString().padStart(2, '0');
+            countdownSeconds.textContent = seconds.toString().padStart(2, '0');
+        }
+
+        // Activate photo cards
+        function activateCards() {
+            setTimeout(() => {
+                cardMe.classList.add('active');
+            }, 500);
+
+            setTimeout(() => {
+                cardYou.classList.add('active');
+            }, 1000);
+
+            setTimeout(() => {
+                startCrossing();
+            }, 2000);
+        }
+
+        // Handle hamburger menu
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.innerHTML = navMenu.classList.contains('active')
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Event Listeners
+        startCrossingBtn.addEventListener('click', startCrossing);
+        stopCrossingBtn.addEventListener('click', stopCrossing);
+        musicToggleBtn.addEventListener('click', toggleMusicPlayer);
+        centerHeart.addEventListener('click', () => {
+            createHeartBurst(20,
+                centerHeart.getBoundingClientRect().left + centerHeart.offsetWidth / 2,
+                centerHeart.getBoundingClientRect().top + centerHeart.offsetHeight / 2
+            );
+        });
+
+        closePlayer.addEventListener('click', toggleMusicPlayer);
+        playBtn.addEventListener('click', playMusic);
+        pauseBtn.addEventListener('click', pauseMusic);
+        volumeSlider.addEventListener('input', updateVolume);
+
+        // Handle image loading errors
+        document.querySelectorAll('.card-img').forEach(img => {
+            img.onerror = function () {
+                // Fallback to placeholder image
+                this.src = 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=600';
+            };
+        });
+
+        // Initialize
+        window.addEventListener('load', () => {
+            createStars();
+            createJourneyHearts();
+            animateLoveMeter();
+            updateCountdown();
+            activateCards();
+
+            // Try to play music automatically with user gesture
+            musicToggleBtn.addEventListener('click', () => {
+                if (!isMusicPlaying) {
+                    playMusic();   // 🎵 PLAY
+                } else {
+                    pauseMusic();  // ⏸ PAUSE
+                }
+            });
+
+
+
+            // Update countdown every second
+            setInterval(updateCountdown, 1000);
+
+            // Replenish journey hearts periodically
+            setInterval(() => {
+                createJourneyHearts();
+            }, 10000);
+        });
+
+        // Set initial volume
+        updateVolume();
+
+        // Add CSS for fallback images
+        const style = document.createElement('style');
+        style.textContent = `
+            .card-img {
+                background: linear-gradient(45deg, #ff66cc, #ffcc00, #66ccff);
+                background-size: 400% 400%;
+                animation: gradientBG 5s ease infinite;
+            }
+            
+            @keyframes gradientBG {
+                0% { background-position: 0% 50%; }
+                50% { background-position: 100% 50%; }
+                100% { background-position: 0% 50%; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>

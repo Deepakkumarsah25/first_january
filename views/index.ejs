@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Eternal Love - New Year Magic</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&family=Great+Vibes&family=Sacramento&family=Playfair+Display:wght@700&family=Cinzel:wght@700&family=Parisienne&family=Amatic+SC:wght@700&family=WindSong:wght@500&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="index.css">
+   
+</head>
+<body>
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+    
+    <!-- Stars Background -->
+    <div class="stars" id="stars"></div>
+    
+    <!-- Heart Particles Background -->
+    <div class="heart-bg" id="heartBg"></div>
+    
+    <!-- Magic Dust -->
+    <div class="magic-dust" id="magicDust"></div>
+    
+    <!-- Floating Roses -->
+    <div class="rose-container" id="roseContainer"></div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Eternal Love 2026</a>
+            
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-route="home">
+                        <i class="fas fa-home nav-icon"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/journey" class="nav-link" data-route="journey">
+                        <i class="fas fa-heart nav-icon"></i>
+                        <span>Our Journey</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/gift" class="nav-link" data-route="gift">
+                        <i class="fas fa-gift nav-icon"></i>
+                        <span>Your Gift</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="memories" class="nav-link" data-route="memories">
+                        <i class="fas fa-images nav-icon"></i>
+                        <span>Memories</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/promise" class="nav-link" data-route="promise">
+                        <i class="fas fa-star nav-icon"></i>
+                        <span>Feedback</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section (Home Route) -->
+    <section id="home" class="route-section active hero-section">
+        <div class="love-letter-container">
+            <div class="love-letter" id="loveLetter">
+                <div class="letter-front">
+                    <div class="seal">
+                        <i class="fas fa-heart seal-icon"></i>
+                    </div>
+                    <h1 class="hero-title">My Eternal Love</h1>
+                    <h2 class="hero-subtitle">A New Year's Promise Just For You</h2>
+                    <p class="tap-instruction">Tap the letter to open my heart ❤</p>
+                </div>
+                
+                <div class="letter-back">
+                    <div class="letter-content">
+                        <h2>My Dearest Love,</h2>
+                        <p>As the clock strikes midnight and a new year begins, I want you to know that my love for you grows stronger with each passing moment. You are the most beautiful chapter in my life's story.</p>
+                        <p>This year, I promise to cherish every laugh, comfort every tear, and celebrate every triumph with you. You are my forever and always.</p>
+                        <p>With you, every day feels like a magical journey. Here's to creating infinite more memories together in 2026 and beyond.</p>
+                        <p class="signature">Forever Yours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Enhanced Creative Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Our Love Story</h3>
+                <p style="color: #ccccff; line-height: 1.8; font-size: 1.1rem; margin-bottom: 20px;">
+                    Every moment with you is a beautiful memory etched in my heart. This digital love letter is just a small token of my infinite affection for you.
+                </p>
+                <div class="love-meter">
+                    <div class="love-fill" id="loveFill"></div>
+                </div>
+                <p style="color: #ffcc00; font-family: 'Dancing Script', cursive; font-size: 1.5rem; text-align: center;">
+                    Love Level: Infinite
+                </p>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Love Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="#home" data-route="home"><i class="fas fa-heartbeat"></i> Home & Love Letter</a></li>
+                    <li><a href="/journey" data-route="journey"><i class="fas fa-road"></i> Our Journey Together</a></li>
+                    <li><a href="/gift" data-route="gift"><i class="fas fa-gift"></i> Your Special Gift</a></li>
+                    <li><a href="/memories" data-route="memories"><i class="fas fa-camera-retro"></i> Precious Memories</a></li>
+                    <li><a href="/promise" data-route="promise"><i class="fas fa-hand-holding-heart"></i> Feedback</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Connect Our Hearts</h3>
+                <div class="footer-social">
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-heart"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-music"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-video"></i>
+                    </a>
+                </div>
+                
+                <div class="countdown-container">
+                    <div class="countdown-title">Our Next Anniversary</div>
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="days">365</div>
+                            <div class="countdown-label">Days</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="hours">23</div>
+                            <div class="countdown-label">Hours</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="minutes">59</div>
+                            <div class="countdown-label">Minutes</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="seconds">59</div>
+                            <div class="countdown-label">Seconds</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p style="font-size: 1.3rem; margin-bottom: 20px;">
+                Created with <span class="footer-heart">❤</span> for the most special person in my life
+            </p>
+            <p style="margin-bottom: 20px; font-size: 1.1rem; color: #ccccff;">
+                Happy New Year 2026! May our love continue to blossom like eternal roses.
+            </p>
+            <div style="margin-top: 30px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p style="color: #9999ff; font-size: 1rem;">
+                    © 2026 Eternal Love Journey. All rights reserved.<br>
+                    Made with magic, love, and infinite affection
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const loveLetter = document.getElementById('loveLetter');
+        const heartBg = document.getElementById('heartBg');
+        const magicDust = document.getElementById('magicDust');
+        const roseContainer = document.getElementById('roseContainer');
+        const starsContainer = document.getElementById('stars');
+        const loveFill = document.getElementById('loveFill');
+        const countdownDays = document.getElementById('days');
+        const countdownHours = document.getElementById('hours');
+        const countdownMinutes = document.getElementById('minutes');
+        const countdownSeconds = document.getElementById('seconds');
+        
+        // State variables
+        let isMenuOpen = false;
+        
+        // Create stars background
+        function createStars() {
+            const starCount = 300;
+            
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                
+                const size = Math.random() * 3;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const opacity = 0.2 + Math.random() * 0.8;
+                const twinkleDelay = Math.random() * 5;
+                
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                star.style.left = `${left}%`;
+                star.style.top = `${top}%`;
+                star.style.opacity = opacity;
+                star.style.animationDelay = `${twinkleDelay}s`;
+                
+                starsContainer.appendChild(star);
+            }
+        }
+        
+        // Create floating hearts
+        function createFloatingHearts() {
+            const heartCount = 50;
+            const hearts = ['❤', '💖', '💕', '💗', '💓', '💞', '💘', '💝'];
+            
+            for (let i = 0; i < heartCount; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.classList.add('heart-particle');
+                    heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                    
+                    const size = 20 + Math.random() * 40;
+                    const left = Math.random() * 100;
+                    const duration = 15 + Math.random() * 20;
+                    const delay = Math.random() * 5;
+                    const color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+                    
+                    heart.style.left = `${left}%`;
+                    heart.style.fontSize = `${size}px`;
+                    heart.style.color = color;
+                    heart.style.animationDelay = `${delay}s`;
+                    heart.style.animationDuration = `${duration}s`;
+                    
+                    heartBg.appendChild(heart);
+                    
+                    // Remove heart after animation
+                    setTimeout(() => {
+                        if (heart.parentNode) {
+                            heart.remove();
+                        }
+                    }, (duration + delay) * 1000);
+                }, i * 300);
+            }
+        }
+        
+        // Create magic dust particles
+        function createMagicDust() {
+            const dustCount = 100;
+            
+            for (let i = 0; i < dustCount; i++) {
+                const dust = document.createElement('div');
+                dust.classList.add('dust-particle');
+                
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const delay = Math.random() * 5;
+                const duration = 2 + Math.random() * 3;
+                const size = 2 + Math.random() * 4;
+                
+                dust.style.left = `${left}%`;
+                dust.style.top = `${top}%`;
+                dust.style.width = `${size}px`;
+                dust.style.height = `${size}px`;
+                dust.style.animation = `sparkleFlash ${duration}s infinite ${delay}s`;
+                
+                magicDust.appendChild(dust);
+            }
+        }
+        
+        // Create floating roses
+        function createFloatingRoses() {
+            const roseCount = 20;
+            
+            for (let i = 0; i < roseCount; i++) {
+                setTimeout(() => {
+                    const rose = document.createElement('div');
+                    rose.classList.add('floating-rose');
+                    rose.innerHTML = '🌹';
+                    
+                    const left = Math.random() * 100;
+                    const duration = 20 + Math.random() * 20;
+                    const delay = Math.random() * 10;
+                    const size = 30 + Math.random() * 50;
+                    
+                    rose.style.left = `${left}%`;
+                    rose.style.fontSize = `${size}px`;
+                    rose.style.animationDelay = `${delay}s`;
+                    rose.style.animationDuration = `${duration}s`;
+                    
+                    roseContainer.appendChild(rose);
+                    
+                    // Remove rose after animation
+                    setTimeout(() => {
+                        if (rose.parentNode) {
+                            rose.remove();
+                        }
+                    }, (duration + delay) * 1000);
+                }, i * 1000);
+            }
+        }
+        
+        // Update love meter animation
+        function animateLoveMeter() {
+            let width = 95;
+            const interval = setInterval(() => {
+                width = width === 95 ? 100 : 95;
+                loveFill.style.width = `${width}%`;
+            }, 2000);
+        }
+        
+        // Update countdown timer
+        function updateCountdown() {
+            // Set next anniversary date (example: 1 year from now)
+            const now = new Date();
+            const nextAnniversary = new Date(now.getFullYear() + 1, 0, 1); // Next New Year
+            
+            const diff = nextAnniversary - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            countdownDays.textContent = days.toString().padStart(2, '0');
+            countdownHours.textContent = hours.toString().padStart(2, '0');
+            countdownMinutes.textContent = minutes.toString().padStart(2, '0');
+            countdownSeconds.textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Handle love letter click
+        loveLetter.addEventListener('click', function() {
+            this.classList.toggle('open');
+            
+            // Create heart burst effect
+            if (this.classList.contains('open')) {
+                createHeartBurst(20, 
+                    this.getBoundingClientRect().left + this.offsetWidth/2,
+                    this.getBoundingClientRect().top + this.offsetHeight/2
+                );
+                
+                // Add more floating hearts
+                for (let i = 0; i < 10; i++) {
+                    setTimeout(() => {
+                        createHeartBurst(5, 
+                            this.getBoundingClientRect().left + this.offsetWidth/2,
+                            this.getBoundingClientRect().top + this.offsetHeight/2
+                        );
+                    }, i * 200);
+                }
+            }
+        });
+        
+        // Create heart burst animation
+        function createHeartBurst(count, originX, originY) {
+            const hearts = ['❤', '💖', '💕', '💗', '💓', '💞'];
+            
+            for (let i = 0; i < count; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                    heart.style.position = 'absolute';
+                    heart.style.left = `${originX}px`;
+                    heart.style.top = `${originY}px`;
+                    heart.style.fontSize = `${20 + Math.random() * 30}px`;
+                    heart.style.color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+                    heart.style.pointerEvents = 'none';
+                    heart.style.zIndex = '1000';
+                    heart.style.opacity = '0.8';
+                    heart.style.textShadow = '0 0 10px currentColor';
+                    
+                    document.body.appendChild(heart);
+                    
+                    // Random movement
+                    const angle = Math.random() * Math.PI * 2;
+                    const distance = 100 + Math.random() * 200;
+                    const duration = 1000 + Math.random() * 1000;
+                    
+                    const animation = heart.animate([
+                        { 
+                            transform: 'translate(0, 0) scale(1)', 
+                            opacity: 0.8 
+                        },
+                        { 
+                            transform: `translate(${Math.cos(angle) * distance}px, ${Math.sin(angle) * distance}px) scale(1.5)`, 
+                            opacity: 0 
+                        }
+                    ], {
+                        duration: duration,
+                        easing: 'cubic-bezier(0.215, 0.610, 0.355, 1)'
+                    });
+                    
+                    animation.onfinish = () => heart.remove();
+                }, i * 50);
+            }
+        }
+        
+        // Toggle mobile menu
+        function toggleMenu() {
+            isMenuOpen = !isMenuOpen;
+            
+            if (isMenuOpen) {
+                navMenu.classList.add('active');
+                menuOverlay.classList.add('active');
+                hamburger.innerHTML = '<i class="fas fa-times"></i>';
+                document.body.classList.add('menu-open');
+                hamburger.style.background = 'rgba(255, 102, 204, 0.3)';
+            } else {
+                navMenu.classList.remove('active');
+                menuOverlay.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+                document.body.classList.remove('menu-open');
+                hamburger.style.background = 'rgba(255, 102, 204, 0.1)';
+            }
+        }
+        
+        // Close menu when clicking on overlay or link
+        menuOverlay.addEventListener('click', toggleMenu);
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (isMenuOpen) {
+                    toggleMenu();
+                }
+            });
+        });
+        
+        // Close menu with Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && isMenuOpen) {
+                toggleMenu();
+            }
+        });
+        
+        // Initialize
+        window.addEventListener('load', () => {
+            createStars();
+            createFloatingHearts();
+            createMagicDust();
+            createFloatingRoses();
+            animateLoveMeter();
+            updateCountdown();
+            
+            // Update countdown every second
+            setInterval(updateCountdown, 1000);
+            
+            // Replenish floating elements periodically
+            setInterval(() => {
+                createFloatingHearts();
+                createFloatingRoses();
+            }, 10000);
+            
+            // Auto-open letter after 3 seconds
+            setTimeout(() => {
+                loveLetter.classList.add('open');
+                createHeartBurst(15, 
+                    loveLetter.getBoundingClientRect().left + loveLetter.offsetWidth/2,
+                    loveLetter.getBoundingClientRect().top + loveLetter.offsetHeight/2
+                );
+            }, 3000);
+            
+            // Hamburger event listener
+            hamburger.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggleMenu();
+            });
+        });
+        
+        // Sparkle flash animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes sparkleFlash {
+                0%, 100% { opacity: 0; transform: scale(0); }
+                50% { opacity: 1; transform: scale(1); }
+            }
+            
+            /* Smooth transitions */
+            * {
+                transition: all 0.3s ease;
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Prevent content shift on mobile
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768 && isMenuOpen) {
+                toggleMenu();
+            }
+        });
+    </script>
+</body>
+</html>

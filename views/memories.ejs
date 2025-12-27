@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Eternal Love - New Year Magic</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&family=Great+Vibes&family=Sacramento&family=Playfair+Display:wght@700&family=Cinzel:wght@700&family=Parisienne&family=Amatic+SC:wght@700&family=WindSong:wght@500&family=Rouge+Script&family=Mr+De+Haviland&family=Qwitcher+Grypen:wght@700&family=Caveat:wght@700&family=Pacifico&family=Marck+Script&family=Gloria+Hallelujah&family=Indie+Flower&display=swap" rel="stylesheet">
+    <style>
+        /* RESET & BASE STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #000;
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(120, 0, 80, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(0, 100, 120, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(120, 80, 0, 0.3) 0%, transparent 50%),
+                linear-gradient(135deg, #0a0a2a 0%, #1a0033 30%, #33001a 70%, #000d33 100%);
+        }
+        
+        /* ANIMATED NAVBAR */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(10, 10, 42, 0.95);
+            backdrop-filter: blur(15px);
+            border-bottom: 2px solid rgba(255, 102, 204, 0.3);
+            padding: 20px 0;
+            transform: translateY(-100%);
+            animation: slideDown 1s forwards 0.5s;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        @keyframes slideDown {
+            to { transform: translateY(0); }
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .nav-logo {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.8rem;
+            background: linear-gradient(to right, #ff66cc, #ffcc00);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-decoration: none;
+            position: relative;
+            padding-right: 20px;
+        }
+        
+        .nav-logo::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 3px;
+            height: 40px;
+            background: linear-gradient(to bottom, #ff66cc, #ffcc00);
+            animation: pulseGlow 2s infinite;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+        
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.7s;
+        }
+        
+        .nav-link:hover::before {
+            left: 100%;
+        }
+        
+        .nav-link:hover {
+            background: linear-gradient(135deg, rgba(255, 102, 204, 0.2), rgba(255, 204, 0, 0.2));
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 102, 204, 0.3);
+        }
+        
+        .nav-link.active {
+            background: linear-gradient(135deg, #ff0066, #ff6600);
+            box-shadow: 0 0 30px rgba(255, 102, 204, 0.5);
+        }
+        
+        .nav-icon {
+            font-size: 1.5rem;
+            animation: rotateIcon 3s infinite linear;
+        }
+        
+        /* MEMORIES SECTION */
+        .memories-section {
+            min-height: 100vh;
+            padding: 150px 20px 100px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Animated Memories Background */
+        .memories-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        .memory-particle {
+            position: absolute;
+            font-size: 24px;
+            opacity: 0;
+            animation: memoryFloat 15s infinite linear;
+        }
+        
+        /* Memories Title Container */
+        .memories-title-container {
+            text-align: center;
+            margin-bottom: 80px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .memories-main-title {
+            font-family: 'Indie Flower', cursive;
+            font-size: 6rem;
+            color: #ffcc00;
+            margin-bottom: 10px;
+            text-shadow: 
+                0 0 30px rgba(255, 204, 0, 0.8),
+                0 0 60px rgba(255, 204, 0, 0.5);
+            animation: memoriesTitleGlow 4s infinite alternate;
+        }
+        
+        .memories-subtitle {
+            font-family: 'Gloria Hallelujah', cursive;
+            font-size: 2.5rem;
+            color: #ffccff;
+            margin-bottom: 30px;
+            animation: subtitleFloat 6s infinite ease-in-out;
+        }
+        
+        /* Photo Album Container */
+        .album-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin: 60px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 20;
+        }
+        
+        /* Locked Photo Album */
+        .photo-album {
+            position: relative;
+            width: 500px;
+            height: 400px;
+            background: linear-gradient(135deg, #1a0033, #33001a);
+            border-radius: 20px;
+            box-shadow: 
+                0 30px 80px rgba(0, 0, 0, 0.8),
+                inset 0 0 60px rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+            animation: albumFloat 8s infinite ease-in-out;
+            overflow: hidden;
+            border: 15px solid #ffcc00;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .photo-album:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 
+                0 40px 100px rgba(0, 0, 0, 0.9),
+                0 0 80px rgba(255, 204, 0, 0.5);
+        }
+        
+        .album-cover {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 102, 204, 0.9), rgba(255, 204, 0, 0.9));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            transition: transform 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        
+        .photo-album.open .album-cover {
+            transform: rotateY(-180deg);
+        }
+        
+        .album-lock {
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, #ff0066, #ff6600);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            box-shadow: 
+                0 0 40px #ff0066,
+                inset 0 0 20px rgba(255, 255, 255, 0.3);
+            animation: lockBounce 2s infinite ease-in-out;
+        }
+        
+        .album-lock-icon {
+            font-size: 2.5rem;
+            color: white;
+        }
+        
+        .album-instruction {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: white;
+            margin-top: 20px;
+            text-align: center;
+            animation: pulseInstruction 2s infinite;
+        }
+        
+        /* Album Content (Hidden until opened) */
+        .album-content {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transform: scale(0.8);
+            transition: all 1s ease 0.5s;
+        }
+        
+        .photo-album.open .album-content {
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+        .memory-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .memory-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .memory-item:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+        
+        .memory-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+        
+        .memory-item:hover::before {
+            transform: translateX(100%);
+        }
+        
+        .memory-item:nth-child(1) { background: linear-gradient(135deg, #ff0066, #ff6600); }
+        .memory-item:nth-child(2) { background: linear-gradient(135deg, #0066ff, #6600ff); }
+        .memory-item:nth-child(3) { background: linear-gradient(135deg, #00cc66, #00ff99); }
+        .memory-item:nth-child(4) { background: linear-gradient(135deg, #ffcc00, #ff9900); }
+        .memory-item:nth-child(5) { 
+            background: linear-gradient(135deg, #ff66cc, #ff99ff);
+            grid-column: span 2;
+        }
+        .memory-item:nth-child(6) { background: linear-gradient(135deg, #9966ff, #cc99ff); }
+        
+        /* Memory Modal for Viewing Details */
+        .memory-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+        }
+        
+        .memory-modal.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        .memory-modal-content {
+            background: linear-gradient(135deg, #1a0033, #33001a);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 
+                0 0 100px rgba(255, 102, 204, 0.8),
+                inset 0 0 50px rgba(255, 255, 255, 0.1);
+            transform: scale(0.8);
+            transition: transform 0.5s ease;
+            border: 5px solid #ffcc00;
+            position: relative;
+        }
+        
+        .memory-modal.active .memory-modal-content {
+            transform: scale(1);
+        }
+        
+        .close-memory {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            color: #ff66cc;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .close-memory:hover {
+            transform: rotate(90deg);
+        }
+        
+        .memory-modal-content h3 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3rem;
+            color: #ffcc00;
+            margin-bottom: 20px;
+        }
+        
+        .memory-modal-content p {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #ffccff;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        
+        /* Permission Modal for Memories */
+        .memories-permission-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 1s ease;
+        }
+        
+        .memories-permission-modal.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        .memories-permission-content {
+            background: linear-gradient(135deg, #0066ff, #6600ff, #cc00ff);
+            padding: 60px;
+            border-radius: 30px;
+            max-width: 800px;
+            text-align: center;
+            box-shadow: 
+                0 0 100px rgba(102, 0, 255, 0.8),
+                inset 0 0 50px rgba(255, 255, 255, 0.2);
+            transform: scale(0.5);
+            transition: transform 1s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .memories-permission-modal.active .memories-permission-content {
+            transform: scale(1);
+        }
+        
+        .memories-permission-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            animation: shine 3s infinite;
+        }
+        
+        .memories-permission-content h2 {
+            font-family: 'Pacifico', cursive;
+            font-size: 4rem;
+            margin-bottom: 30px;
+            color: white;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+        
+        .memories-permission-content p {
+            font-size: 1.8rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            font-family: 'Dancing Script', cursive;
+            color: white;
+        }
+        
+        .memories-permission-buttons {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .memories-permission-btn {
+            padding: 20px 50px;
+            font-size: 1.8rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            min-width: 300px;
+            position: relative;
+            overflow: hidden;
+            z-index: 20;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            letter-spacing: 1px;
+        }
+        
+        .memories-yes-btn {
+            background: linear-gradient(135deg, #00cc66, #00ff99);
+            color: white;
+        }
+        
+        .memories-no-btn {
+            background: linear-gradient(135deg, #ff3333, #ff6666);
+            color: white;
+        }
+        
+        .memories-permission-btn:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+        }
+        
+        .memories-permission-btn:active {
+            transform: translateY(-5px) scale(1.02);
+        }
+        
+        .memories-permission-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.7s;
+        }
+        
+        .memories-permission-btn:hover::before {
+            left: 100%;
+        }
+        
+        /* Memories Celebration */
+        .memories-celebration {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1500;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+        
+        .memories-celebration.active {
+            opacity: 1;
+        }
+        
+        .photo-frame {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border: 10px solid #ffcc00;
+            border-radius: 10px;
+            box-shadow: 0 0 30px #ffcc00;
+            opacity: 0;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+        
+        /* ENHANCED CREATIVE FOOTER */
+        .footer {
+            background: linear-gradient(to top, rgba(10, 10, 42, 0.98), rgba(26, 0, 51, 0.95));
+            padding: 100px 0 60px;
+            margin-top: 100px;
+            position: relative;
+            overflow: hidden;
+            border-top: 3px solid transparent;
+            background-clip: padding-box;
+            border-image: linear-gradient(45deg, #ff0066, #ffcc00, #0066ff, #6600ff) 1;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, 
+                #ff0066, #ff6600, #ffcc00, #00cc66, 
+                #0066ff, #6600ff, #cc00ff);
+            background-size: 400% 400%;
+            animation: rainbowSlide 3s infinite linear;
+        }
+        
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 60px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .footer-column {
+            position: relative;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 102, 204, 0.2);
+            transition: all 0.4s ease;
+        }
+        
+        .footer-column:hover {
+            transform: translateY(-10px);
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.4),
+                0 0 30px rgba(255, 102, 204, 0.3);
+            border-color: rgba(255, 102, 204, 0.5);
+        }
+        
+        .footer-column h3 {
+            font-family: 'Amatic SC', cursive;
+            font-size: 3rem;
+            color: #ffcc00;
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, #ff66cc, #ffcc00);
+            border-radius: 2px;
+        }
+        
+        .footer-links {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .footer-links li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .footer-links li::before {
+            content: '❥';
+            position: absolute;
+            left: 0;
+            color: #ff66cc;
+            font-size: 1.2rem;
+        }
+        
+        .footer-links a {
+            color: #ccccff;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .footer-links a:hover {
+            color: #ff66cc;
+            transform: translateX(10px);
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .social-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(255, 102, 204, 0.2), rgba(255, 204, 0, 0.2));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: white;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .social-icon::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.7s;
+        }
+        
+        .social-icon:hover::before {
+            left: 100%;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-10px) scale(1.1);
+            background: linear-gradient(135deg, #ff0066, #ff6600);
+            box-shadow: 0 10px 30px rgba(255, 102, 204, 0.5);
+        }
+        
+        .love-meter {
+            width: 100%;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 20px 0;
+            position: relative;
+        }
+        
+        .love-fill {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(90deg, #ff0066, #ffcc00);
+            border-radius: 10px;
+            animation: lovePulse 2s infinite alternate;
+            position: relative;
+        }
+        
+        .love-fill::after {
+            content: '∞';
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+        }
+        
+        .countdown-container {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            border: 1px solid rgba(255, 102, 204, 0.3);
+        }
+        
+        .countdown-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: #ffcc00;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+        
+        .countdown-item {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .countdown-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ff66cc;
+            text-shadow: 0 0 10px rgba(255, 102, 204, 0.5);
+        }
+        
+        .countdown-label {
+            font-size: 0.9rem;
+            color: #ccccff;
+            margin-top: 5px;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 80px;
+            margin-top: 80px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #9999ff;
+            font-size: 1.1rem;
+            position: relative;
+        }
+        
+        .footer-heart {
+            color: #ff3366;
+            animation: heartbeat 1.5s infinite;
+            font-size: 2.5rem;
+            margin: 0 10px;
+            display: inline-block;
+            filter: drop-shadow(0 0 10px rgba(255, 51, 102, 0.5));
+        }
+        
+        /* STARS BACKGROUND */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        
+        .star {
+            position: absolute;
+            background-color: #fff;
+            border-radius: 50%;
+            animation: twinkle 5s infinite;
+        }
+        
+        /* ANIMATIONS */
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+        
+        @keyframes rotateIcon {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        @keyframes memoryFloat {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-100px) rotate(720deg);
+                opacity: 0;
+            }
+        }
+        
+        @keyframes memoriesTitleGlow {
+            0% { 
+                text-shadow: 0 0 30px rgba(255, 204, 0, 0.8),
+                            0 0 60px rgba(255, 204, 0, 0.5); 
+            }
+            100% { 
+                text-shadow: 0 0 50px rgba(255, 204, 0, 1),
+                            0 0 100px rgba(255, 204, 0, 0.8),
+                            0 0 150px rgba(255, 204, 0, 0.4); 
+            }
+        }
+        
+        @keyframes albumFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(1deg); }
+        }
+        
+        @keyframes lockBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        
+        @keyframes pulseInstruction {
+            0%, 100% { opacity: 0.7; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.05); }
+        }
+        
+        @keyframes rainbowSlide {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 400% 50%; }
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.05); }
+        }
+        
+        @keyframes lovePulse {
+            0% { width: 95%; }
+            100% { width: 100%; }
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 1; }
+        }
+        
+        @keyframes subtitleFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        @keyframes photoFrameFloat {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 1;
+            }
+            80% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 1200px) {
+            .memories-main-title {
+                font-size: 5rem;
+            }
+            
+            .photo-album {
+                width: 450px;
+                height: 360px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .navbar {
+                padding: 15px 0;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-menu {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .memories-main-title {
+                font-size: 4rem;
+            }
+            
+            .memories-subtitle {
+                font-size: 2.2rem;
+            }
+            
+            .photo-album {
+                width: 400px;
+                height: 320px;
+            }
+            
+            .memory-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+            
+            .memories-permission-content {
+                padding: 40px;
+                margin: 20px;
+            }
+            
+            .memories-permission-content h2 {
+                font-size: 3rem;
+            }
+            
+            .memories-permission-btn {
+                min-width: 250px;
+                padding: 15px 30px;
+                font-size: 1.5rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .memories-main-title {
+                font-size: 3.5rem;
+            }
+            
+            .memories-subtitle {
+                font-size: 2rem;
+            }
+            
+            .photo-album {
+                width: 350px;
+                height: 280px;
+            }
+            
+            .memory-item {
+                font-size: 1.5rem;
+            }
+            
+            .memories-permission-content {
+                padding: 30px;
+            }
+            
+            .memories-permission-content h2 {
+                font-size: 2.5rem;
+            }
+            
+            .memories-permission-content p {
+                font-size: 1.5rem;
+            }
+            
+            .memories-permission-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .memories-permission-btn {
+                min-width: 100%;
+            }
+            
+            .nav-link {
+                padding: 8px 15px;
+                font-size: 1rem;
+            }
+        }
+        
+        /* HAMBURGER MENU */
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+                position: absolute;
+                top: 20px;
+                right: 20px;
+            }
+            
+            .nav-menu {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                gap: 10px;
+                margin-top: 20px;
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Stars Background -->
+    <div class="stars" id="stars"></div>
+    
+    <!-- Memories Celebration Effects -->
+    <div class="memories-celebration" id="memoriesCelebration"></div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Eternal Love 2026</a>
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="/" class="nav-link" data-route="home">
+                        <i class="fas fa-home nav-icon"></i>
+                        Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/journey" class="nav-link" data-route="journey">
+                        <i class="fas fa-heart nav-icon"></i>
+                        Our Journey
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/gift" class="nav-link" data-route="gift">
+                        <i class="fas fa-gift nav-icon"></i>
+                        Your Gift
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/memories" class="nav-link active" data-route="memories">
+                        <i class="fas fa-images nav-icon"></i>
+                        Memories
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="/promise" class="nav-link" data-route="promise">
+                        <i class="fas fa-star nav-icon"></i>
+                        Feedback
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Memories Section -->
+    <section id="memories" class="route-section active memories-section">
+        <!-- Animated Memories Background -->
+        <div class="memories-bg" id="memoriesBg"></div>
+        
+        <!-- Memories Title -->
+        <div class="memories-title-container">
+            <h1 class="memories-main-title">Our Precious Memories</h1>
+            <h2 class="memories-subtitle">Moments Captured Forever</h2>
+            
+            <div class="heart-divider">
+                <div class="heart-divider-line"></div>
+                <div class="heart-divider-icon">❤</div>
+                <div class="heart-divider-line"></div>
+            </div>
+            
+            <p style="font-size: 1.3rem; max-width: 800px; margin: 0 auto; color: #ccccff;">
+                A collection of our most beautiful moments, sealed with love. Click to unlock our memories.
+            </p>
+        </div>
+        
+        <!-- Photo Album Container -->
+        <div class="album-container">
+            <div class="photo-album" id="photoAlbum">
+                <!-- Album Cover (Locked) -->
+                <div class="album-cover">
+                    <div class="album-lock">
+                        <i class="fas fa-lock album-lock-icon"></i>
+                    </div>
+                    <h2 style="font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: white; margin-bottom: 20px;">
+                        Memory Album
+                    </h2>
+                    <p style="color: white; font-size: 1.4rem; text-align: center;">
+                        Our special moments await
+                    </p>
+                    <p class="album-instruction">
+                        Click to unlock memories
+                    </p>
+                </div>
+                
+                <!-- Album Content (Hidden until opened) -->
+                <div class="album-content">
+                    <div class="memory-grid">
+                        <div class="memory-item" data-memory="1">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="memory-item" data-memory="2">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="memory-item" data-memory="3">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <div class="memory-item" data-memory="4">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="memory-item" data-memory="5">
+                            <i class="fas fa-kiss-wink-heart"></i>
+                        </div>
+                        <div class="memory-item" data-memory="6">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Memory Details Modal -->
+        <div class="memory-modal" id="memoryModal">
+            <div class="memory-modal-content">
+                <button class="close-memory" id="closeMemory">
+                    <i class="fas fa-times"></i>
+                </button>
+                <h3 id="memoryTitle">Memory Title</h3>
+                <p id="memoryDescription">Memory description will appear here...</p>
+                <div style="margin-top: 30px; font-family: 'Caveat', cursive; font-size: 1.8rem; color: #ffcc00;">
+                    ❤ Always remember this moment ❤
+                </div>
+            </div>
+        </div>
+        
+        <!-- Permission Modal for Memories -->
+        <div class="memories-permission-modal" id="memoriesPermissionModal">
+            <div class="memories-permission-content">
+                <h2>Unlock Our Memories</h2>
+                <p>
+                    My love, these memories are the most precious treasures of my heart...
+                </p>
+                <p style="font-size: 2.2rem; color: #ffcc00; margin: 30px 0;">
+                    Will you walk down memory lane with me and relive our beautiful moments?
+                </p>
+                <p>
+                    Each memory is a piece of our love story that I cherish deeply.
+                </p>
+                
+                <div class="memories-permission-buttons">
+                    <button class="memories-permission-btn memories-yes-btn" id="memoriesYesBtn">
+                        <i class="fas fa-heart"></i>
+                        Yes, Let's Remember Together
+                    </button>
+                    
+                    <button class="memories-permission-btn memories-no-btn" id="memoriesNoBtn">
+                        <i class="fas fa-lock"></i>
+                        Keep Them Safe For Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Enhanced Creative Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Our Love Story</h3>
+                <p style="color: #ccccff; line-height: 1.8; font-size: 1.1rem; margin-bottom: 20px;">
+                    Every moment with you is a beautiful memory etched in my heart. This digital love letter is just a small token of my infinite affection for you.
+                </p>
+                <div class="love-meter">
+                    <div class="love-fill" id="loveFill"></div>
+                </div>
+                <p style="color: #ffcc00; font-family: 'Dancing Script', cursive; font-size: 1.5rem; text-align: center;">
+                    Love Level: Infinite
+                </p>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Love Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="/" data-route="home"><i class="fas fa-heartbeat"></i> Home & Love Letter</a></li>
+                    <li><a href="/journey" data-route="journey"><i class="fas fa-road"></i> Our Journey Together</a></li>
+                    <li><a href="/gift" data-route="gift"><i class="fas fa-gift"></i> Your Special Gift</a></li>
+                    <li><a href="/memories" data-route="memories"><i class="fas fa-camera-retro"></i> Precious Memories</a></li>
+                    <li><a href="/promise" data-route="promise"><i class="fas fa-hand-holding-heart"></i> Feedback</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Connect Our Hearts</h3>
+                <div class="footer-social">
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-heart"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-music"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fas fa-video"></i>
+                    </a>
+                </div>
+                
+                <div class="countdown-container">
+                    <div class="countdown-title">Our Next Anniversary</div>
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="days">365</div>
+                            <div class="countdown-label">Days</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="hours">23</div>
+                            <div class="countdown-label">Hours</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="minutes">59</div>
+                            <div class="countdown-label">Minutes</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="seconds">59</div>
+                            <div class="countdown-label">Seconds</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p style="font-size: 1.3rem; margin-bottom: 20px;">
+                Created with <span class="footer-heart">❤</span> for the most special person in my life
+            </p>
+            <p style="margin-bottom: 20px; font-size: 1.1rem; color: #ccccff;">
+                Happy New Year 2024! May our love continue to blossom like eternal roses.
+            </p>
+            <div style="margin-top: 30px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p style="color: #9999ff; font-size: 1rem;">
+                    © 2024 Eternal Love Journey. All rights reserved.<br>
+                    Made with magic, love, and infinite affection
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const starsContainer = document.getElementById('stars');
+        const memoriesBg = document.getElementById('memoriesBg');
+        const photoAlbum = document.getElementById('photoAlbum');
+        const memoriesPermissionModal = document.getElementById('memoriesPermissionModal');
+        const memoriesYesBtn = document.getElementById('memoriesYesBtn');
+        const memoriesNoBtn = document.getElementById('memoriesNoBtn');
+        const memoriesCelebration = document.getElementById('memoriesCelebration');
+        const memoryModal = document.getElementById('memoryModal');
+        const closeMemory = document.getElementById('closeMemory');
+        const memoryTitle = document.getElementById('memoryTitle');
+        const memoryDescription = document.getElementById('memoryDescription');
+        const loveFill = document.getElementById('loveFill');
+        const countdownDays = document.getElementById('days');
+        const countdownHours = document.getElementById('hours');
+        const countdownMinutes = document.getElementById('minutes');
+        const countdownSeconds = document.getElementById('seconds');
+
+        // Memory data
+        const memories = {
+            1: {
+                title: "First Meeting",
+                description: "The day our eyes met and my world changed forever. I knew right then you were special. That moment is etched in my heart forever."
+            },
+            2: {
+                title: "Starry Night",
+                description: "That magical evening under the stars when we talked for hours. Your laughter was the most beautiful sound I'd ever heard."
+            },
+            3: {
+                title: "Your Beautiful Smile",
+                description: "Every time you smile, the world becomes a brighter place. This memory captures your radiant joy that lights up my life."
+            },
+            4: {
+                title: "Our First Adventure",
+                description: "Exploring new places together, hand in hand. Every journey with you feels like a beautiful adventure filled with love."
+            },
+            5: {
+                title: "Perfect Moments",
+                description: "Those quiet moments just being together, where words weren't needed. Your presence alone completes me."
+            },
+            6: {
+                title: "Dancing in the Rain",
+                description: "That spontaneous dance in the rain, laughing without a care in the world. With you, even rainy days feel magical."
+            }
+        };
+
+        // State Variables
+        let isAlbumOpened = false;
+        let hasMemoriesPermission = false;
+
+        // Create stars background
+        function createStars() {
+            const starCount = 300;
+            
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                
+                const size = Math.random() * 3;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const opacity = 0.2 + Math.random() * 0.8;
+                const twinkleDelay = Math.random() * 5;
+                
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                star.style.left = `${left}%`;
+                star.style.top = `${top}%`;
+                star.style.opacity = opacity;
+                star.style.animationDelay = `${twinkleDelay}s`;
+                
+                starsContainer.appendChild(star);
+            }
+        }
+
+        // Create memory particles
+        function createMemoryParticles() {
+            const particleCount = 40;
+            const particles = ['📸', '🎞️', '💖', '🌟', '✨', '📷', '❤️', '💫'];
+            
+            for (let i = 0; i < particleCount; i++) {
+                setTimeout(() => {
+                    const particle = document.createElement('div');
+                    particle.classList.add('memory-particle');
+                    particle.innerHTML = particles[Math.floor(Math.random() * particles.length)];
+                    
+                    const size = 20 + Math.random() * 30;
+                    const left = Math.random() * 100;
+                    const duration = 15 + Math.random() * 20;
+                    const delay = Math.random() * 5;
+                    const color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+                    
+                    particle.style.left = `${left}%`;
+                    particle.style.fontSize = `${size}px`;
+                    particle.style.color = color;
+                    particle.style.animationDelay = `${delay}s`;
+                    particle.style.animationDuration = `${duration}s`;
+                    
+                    memoriesBg.appendChild(particle);
+                    
+                    // Remove particle after animation
+                    setTimeout(() => {
+                        if (particle.parentNode) {
+                            particle.remove();
+                        }
+                    }, (duration + delay) * 1000);
+                }, i * 400);
+            }
+        }
+
+        // Create photo frame celebration
+        function createPhotoFrameCelebration() {
+            const frameCount = 30;
+            
+            for (let i = 0; i < frameCount; i++) {
+                setTimeout(() => {
+                    const frame = document.createElement('div');
+                    frame.classList.add('photo-frame');
+                    
+                    const size = 60 + Math.random() * 80;
+                    const left = Math.random() * 100;
+                    const duration = 3 + Math.random() * 4;
+                    const delay = Math.random() * 2;
+                    const emojis = ['📸', '❤️', '💖', '🌟', '✨', '📷', '💫', '🎞️'];
+                    const emoji = emojis[Math.floor(Math.random() * emojis.length)];
+                    
+                    frame.style.left = `${left}%`;
+                    frame.style.width = `${size}px`;
+                    frame.style.height = `${size}px`;
+                    frame.style.animation = `photoFrameFloat ${duration}s ease-in ${delay}s forwards`;
+                    frame.innerHTML = emoji;
+                    
+                    memoriesCelebration.appendChild(frame);
+                    
+                    // Remove frame after animation
+                    setTimeout(() => {
+                        if (frame.parentNode) {
+                            frame.remove();
+                        }
+                    }, (duration + delay) * 1000);
+                }, i * 100);
+            }
+        }
+
+        // Show memories permission modal
+        function showMemoriesPermissionModal() {
+            memoriesPermissionModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Hide memories permission modal
+        function hideMemoriesPermissionModal() {
+            memoriesPermissionModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Open album with celebration
+        function openAlbum() {
+            if (!isAlbumOpened && hasMemoriesPermission) {
+                // Start celebration
+                memoriesCelebration.classList.add('active');
+                createPhotoFrameCelebration();
+                
+                // Open photo album
+                photoAlbum.classList.add('open');
+                isAlbumOpened = true;
+                
+                // Hide permission modal
+                hideMemoriesPermissionModal();
+                
+                // Play celebration sound
+                playMemoryCelebrationSound();
+                
+                // Show message
+                setTimeout(() => {
+                    alert("🎞️ Welcome to our memory lane! Click on any memory to relive that special moment. 💖");
+                }, 1500);
+            }
+        }
+
+        // Show memory details
+        function showMemoryDetails(memoryId) {
+            if (memories[memoryId]) {
+                memoryTitle.textContent = memories[memoryId].title;
+                memoryDescription.textContent = memories[memoryId].description;
+                memoryModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Play memory celebration sound
+        function playMemoryCelebrationSound() {
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                
+                // Play nostalgic sound
+                for (let i = 0; i < 3; i++) {
+                    setTimeout(() => {
+                        const oscillator = audioContext.createOscillator();
+                        const gainNode = audioContext.createGain();
+                        
+                        oscillator.connect(gainNode);
+                        gainNode.connect(audioContext.destination);
+                        
+                        oscillator.frequency.setValueAtTime(523.25 + (i * 100), audioContext.currentTime); // C note
+                        oscillator.type = 'sine';
+                        
+                        gainNode.gain.setValueAtTime(0.2, audioContext.currentTime);
+                        gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.8);
+                        
+                        oscillator.start(audioContext.currentTime);
+                        oscillator.stop(audioContext.currentTime + 0.8);
+                    }, i * 200);
+                }
+            } catch (e) {
+                console.log("Audio not supported");
+            }
+        }
+
+        // Animate love meter
+        function animateLoveMeter() {
+            let width = 95;
+            const interval = setInterval(() => {
+                width = width === 95 ? 100 : 95;
+                loveFill.style.width = `${width}%`;
+            }, 2000);
+        }
+
+        // Update countdown timer
+        function updateCountdown() {
+            const now = new Date();
+            const nextAnniversary = new Date(now.getFullYear() + 1, 0, 1);
+            
+            const diff = nextAnniversary - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            countdownDays.textContent = days.toString().padStart(2, '0');
+            countdownHours.textContent = hours.toString().padStart(2, '0');
+            countdownMinutes.textContent = minutes.toString().padStart(2, '0');
+            countdownSeconds.textContent = seconds.toString().padStart(2, '0');
+        }
+
+        // Handle hamburger menu
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Event Listeners
+        photoAlbum.addEventListener('click', () => {
+            if (!isAlbumOpened) {
+                showMemoriesPermissionModal();
+            }
+        });
+
+        // Memory item click handlers
+        document.querySelectorAll('.memory-item').forEach(item => {
+            item.addEventListener('click', () => {
+                if (isAlbumOpened) {
+                    const memoryId = item.getAttribute('data-memory');
+                    showMemoryDetails(memoryId);
+                }
+            });
+        });
+
+        memoriesYesBtn.addEventListener('click', () => {
+            hasMemoriesPermission = true;
+            openAlbum();
+        });
+
+        memoriesNoBtn.addEventListener('click', () => {
+            hideMemoriesPermissionModal();
+            // Make the album shake to indicate it's staying locked
+            photoAlbum.style.animation = 'none';
+            setTimeout(() => {
+                photoAlbum.style.animation = 'albumFloat 8s infinite ease-in-out';
+            }, 10);
+            
+            // Show a sweet message
+            setTimeout(() => {
+                alert("I'll keep our memories safe until you're ready to revisit them. They'll always be here waiting. 💝");
+            }, 500);
+        });
+
+        closeMemory.addEventListener('click', () => {
+            memoryModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close modal when clicking outside
+        memoriesPermissionModal.addEventListener('click', (e) => {
+            if (e.target === memoriesPermissionModal) {
+                hideMemoriesPermissionModal();
+            }
+        });
+
+        memoryModal.addEventListener('click', (e) => {
+            if (e.target === memoryModal) {
+                memoryModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Initialize
+        window.addEventListener('load', () => {
+            createStars();
+            createMemoryParticles();
+            animateLoveMeter();
+            updateCountdown();
+            
+            // Update countdown every second
+            setInterval(updateCountdown, 1000);
+            
+            // Replenish memory particles periodically
+            setInterval(() => {
+                createMemoryParticles();
+            }, 10000);
+            
+            // Show welcome message
+            setTimeout(() => {
+                console.log(`
+                ================================================
+                📸 MEMORIES SECTION 📸
+                ================================================
+                This album contains our precious memories.
+                It requires your permission to open.
+                
+                Click the photo album to begin the permission process.
+                ================================================
+                `);
+            }, 1000);
+        });
+
+        // Add CSS animations for photo frames
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes photoFrameFloat {
+                0% {
+                    transform: translateY(100vh) rotate(0deg);
+                    opacity: 0;
+                }
+                20% {
+                    opacity: 1;
+                }
+                80% {
+                    opacity: 1;
+                }
+                100% {
+                    transform: translateY(-100px) rotate(360deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
