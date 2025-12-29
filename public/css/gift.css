@@ -1,4 +1,4 @@
-  /* RESET & BASE STYLES */
+   /* RESET & BASE STYLES */
         * {
             margin: 0;
             padding: 0;
@@ -243,7 +243,7 @@
             text-align: center;
         }
         
-        /* Gift Lock */
+        /* Gift Lock - PURANE CODE JAISE */
         .gift-lock {
             width: 100px;
             height: 100px;
@@ -258,6 +258,19 @@
                 inset 0 0 30px rgba(255, 255, 255, 0.3);
             animation: lockGlow 3s infinite alternate;
             position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .gift-lock:hover {
+            transform: scale(1.1);
+            box-shadow: 
+                0 0 70px #ffcc00,
+                inset 0 0 40px rgba(255, 255, 255, 0.4);
+        }
+        
+        .gift-lock:active {
+            transform: scale(0.95);
         }
         
         .lock-icon {
@@ -308,7 +321,7 @@
             margin-top: 40px;
         }
         
-        /* Permission Modal */
+        /* Permission Modal - FIXED FOR MOBILE */
         .permission-modal {
             position: fixed;
             top: 0;
@@ -323,6 +336,9 @@
             opacity: 0;
             pointer-events: none;
             transition: opacity 1s ease;
+            padding: 20px;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
         }
         
         .permission-modal.active {
@@ -332,8 +348,8 @@
         
         .permission-content {
             background: linear-gradient(135deg, #ff0066, #ff6600, #ffcc00);
-            padding: 60px;
-            border-radius: 30px;
+            padding: 40px;
+            border-radius: 20px;
             max-width: 800px;
             text-align: center;
             box-shadow: 
@@ -343,6 +359,8 @@
             transition: transform 1s ease;
             position: relative;
             overflow: hidden;
+            width: 100%;
+            margin: auto;
         }
         
         .permission-modal.active .permission-content {
@@ -362,46 +380,47 @@
         
         .permission-content h2 {
             font-family: 'Pacifico', cursive;
-            font-size: 4rem;
-            margin-bottom: 30px;
+            font-size: 3rem;
+            margin-bottom: 20px;
             color: white;
             text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
         }
         
         .permission-content p {
-            font-size: 1.8rem;
-            line-height: 1.8;
-            margin-bottom: 40px;
+            font-size: 1.5rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
             font-family: 'Dancing Script', cursive;
             color: white;
         }
         
         .permission-buttons {
             display: flex;
-            gap: 30px;
+            gap: 20px;
             justify-content: center;
             flex-wrap: wrap;
-            margin-top: 40px;
+            margin-top: 30px;
         }
         
         .permission-btn {
-            padding: 20px 50px;
-            font-size: 1.8rem;
+            padding: 15px 30px;
+            font-size: 1.5rem;
             font-weight: 700;
             border: none;
-            border-radius: 60px;
+            border-radius: 50px;
             cursor: pointer;
             transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 15px;
-            min-width: 300px;
+            gap: 10px;
+            min-width: 280px;
             position: relative;
             overflow: hidden;
             z-index: 20;
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
             letter-spacing: 1px;
+            flex: 1;
         }
         
         .yes-btn {
@@ -415,12 +434,12 @@
         }
         
         .permission-btn:hover {
-            transform: translateY(-10px) scale(1.05);
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
         }
         
         .permission-btn:active {
-            transform: translateY(-5px) scale(1.02);
+            transform: translateY(-3px) scale(1.02);
         }
         
         .permission-btn::before {
@@ -855,7 +874,10 @@
             }
         }
         
-        /* RESPONSIVE DESIGN */
+        /* ================================ */
+        /* MOBILE RESPONSIVE FIXES - CRITICAL */
+        /* ================================ */
+        
         @media (max-width: 1200px) {
             .gift-main-title {
                 font-size: 5rem;
@@ -896,18 +918,18 @@
             }
             
             .permission-content {
-                padding: 40px;
+                padding: 30px;
                 margin: 20px;
             }
             
             .permission-content h2 {
-                font-size: 3rem;
+                font-size: 2.5rem;
             }
             
             .permission-btn {
                 min-width: 250px;
                 padding: 15px 30px;
-                font-size: 1.5rem;
+                font-size: 1.3rem;
             }
             
             .footer-content {
@@ -916,13 +938,31 @@
             }
         }
         
+        /* MOBILE FIXES - MOST IMPORTANT */
         @media (max-width: 768px) {
+            .gift-section {
+                padding: 120px 15px 60px;
+                min-height: auto;
+            }
+            
             .gift-main-title {
-                font-size: 3.5rem;
+                font-size: 3rem;
+                line-height: 1.2;
             }
             
             .gift-subtitle {
-                font-size: 2rem;
+                font-size: 1.8rem;
+                margin-bottom: 20px;
+            }
+            
+            .gift-title-container {
+                margin-bottom: 40px;
+            }
+            
+            .gift-container {
+                height: auto;
+                min-height: 400px;
+                margin: 30px auto;
             }
             
             .gift-box {
@@ -930,30 +970,179 @@
                 height: 280px;
             }
             
-            .permission-content {
-                padding: 30px;
+            /* Gift box when open - FIXED FOR MOBILE */
+            .gift-box.open {
+                transform: rotateY(1800deg) rotateX(20deg) scale(1);
+                margin: 50px auto;
             }
             
-            .permission-content h2 {
+            .box-front {
+                padding: 20px;
+            }
+            
+            .box-front h2 {
+                font-size: 2.2rem;
+                margin-bottom: 10px;
+            }
+            
+            .box-front p {
+                font-size: 1.1rem;
+                padding: 0 10px;
+            }
+            
+            .gift-lock {
+                width: 80px;
+                height: 80px;
+                margin-bottom: 20px;
+            }
+            
+            .lock-icon {
                 font-size: 2.5rem;
             }
             
-            .permission-content p {
+            .gift-instruction {
                 font-size: 1.5rem;
+                margin-top: 15px;
+            }
+            
+            .box-back {
+                padding: 25px;
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            
+            .gift-content h2 {
+                font-size: 2.5rem;
+                margin-bottom: 20px;
+            }
+            
+            .gift-content {
+                font-size: 1.4rem;
+                line-height: 1.6;
+            }
+            
+            .gift-signature {
+                font-size: 2.5rem;
+                margin-top: 20px;
+            }
+            
+            /* Permission Modal - COMPLETELY REDESIGNED FOR MOBILE */
+            .permission-modal {
+                align-items: flex-start;
+                padding-top: 80px;
+                padding-bottom: 40px;
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            
+            .permission-content {
+                padding: 25px 20px;
+                margin: 10px;
+                border-radius: 15px;
+                max-height: 80vh;
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            
+            .permission-content h2 {
+                font-size: 2rem;
+                margin-bottom: 15px;
+            }
+            
+            .permission-content p {
+                font-size: 1.3rem;
+                line-height: 1.5;
+                margin-bottom: 15px;
             }
             
             .permission-buttons {
                 flex-direction: column;
-                align-items: center;
+                gap: 15px;
+                margin-top: 20px;
             }
             
             .permission-btn {
                 min-width: 100%;
+                padding: 15px 20px;
+                font-size: 1.2rem;
+                border-radius: 40px;
+            }
+            
+            .permission-btn:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+            
+            /* Navbar mobile fixes */
+            .nav-logo {
+                font-size: 2.2rem;
             }
             
             .nav-link {
                 padding: 8px 15px;
                 font-size: 1rem;
+            }
+            
+            /* Footer mobile fixes */
+            .footer {
+                padding: 60px 0 40px;
+                margin-top: 60px;
+            }
+            
+            .footer-content {
+                gap: 30px;
+            }
+            
+            .footer-column {
+                padding: 20px;
+            }
+            
+            .footer-column h3 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        /* SMALL MOBILE FIXES */
+        @media (max-width: 480px) {
+            .gift-main-title {
+                font-size: 2.5rem;
+            }
+            
+            .gift-subtitle {
+                font-size: 1.6rem;
+            }
+            
+            .gift-box {
+                width: 260px;
+                height: 260px;
+            }
+            
+            .box-front h2 {
+                font-size: 2rem;
+            }
+            
+            .gift-content h2 {
+                font-size: 2rem;
+            }
+            
+            .gift-content {
+                font-size: 1.3rem;
+            }
+            
+            .permission-content h2 {
+                font-size: 1.8rem;
+            }
+            
+            .permission-content p {
+                font-size: 1.2rem;
+            }
+            
+            .permission-btn {
+                font-size: 1.1rem;
+                padding: 12px 18px;
+            }
+            
+            .nav-logo {
+                font-size: 1.8rem;
             }
         }
         
@@ -973,76 +1162,126 @@
                 position: absolute;
                 top: 20px;
                 right: 20px;
+                z-index: 1001;
+            }
+            
+            .nav-container {
+                flex-direction: row;
+                justify-content: space-between;
             }
             
             .nav-menu {
-                display: none;
-                width: 100%;
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 320px;
+                height: 100vh;
+                background: rgba(10, 10, 42, 0.98);
+                backdrop-filter: blur(15px);
                 flex-direction: column;
-                gap: 10px;
-                margin-top: 20px;
+                justify-content: flex-start;
+                align-items: flex-start;
+                padding: 100px 20px 20px;
+                gap: 15px;
+                transition: right 0.4s ease-in-out;
+                z-index: 999;
             }
             
             .nav-menu.active {
-                display: flex;
+                right: 0;
+            }
+            
+            .nav-item {
+                width: 100%;
+            }
+            
+            .nav-link {
+                width: 100%;
+                justify-content: flex-start;
+                font-size: 1.1rem;
+                padding: 12px 20px;
             }
         }
-          /* ================= MOBILE NAVBAR RIGHT FIX ================= */
-        .nav-menu {
-    transition: right 0.4s ease-in-out;
-}
-/* ===== SLOW & SMOOTH MOBILE NAV SLIDE ===== */
-@media (max-width: 768px) {
-    .nav-menu {
-        transition: right 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
-    }
-}
+        
+        /* Prevent body scroll when modal is open */
+        body.modal-open {
+            overflow: hidden;
+        }
 
-@media (max-width: 768px) {
+        /* ========================= */
+/* EXTRA SMALL MOBILE (≤390) */
+/* ========================= */
+@media (max-width: 390px) {
 
-    .nav-container {
-        flex-direction: row;   /* logo left, hamburger right */
-        align-items: center;
-    }
+  /* Prevent horizontal cut */
+  html, body {
+    width: 100%;
+    overflow-x: hidden;
+  }
 
-    .nav-menu {
-        position: fixed;
-        top: 0;
-        right: -100%;              /* ❌ बाहर hidden */
-        width: 80%;
-        max-width: 320px;
-        height: 100vh;
+  /* NAV MENU FULL FIX */
+  .nav-menu {
+    width: 100%;
+    max-width: 100%;
+    height: 100vh;
+    overflow-y: auto;              /* ✅ SCROLL ENABLE */
+    -webkit-overflow-scrolling: touch;
+    padding-top: 90px;
+    padding-bottom: 40px;
+  }
 
-        background: rgba(10, 10, 42, 0.98);
-        backdrop-filter: blur(15px);
+  /* Each menu item proper spacing */
+  .nav-item {
+    width: 100%;
+  }
 
-        flex-direction: column;
-        justify-content: flex-start;
-        align-items: flex-start;
+  .nav-link {
+    width: 100%;
+    font-size: 1rem;
+    padding: 14px 16px;
+    border-radius: 12px;
+  }
 
-        padding: 100px 20px 20px;
-        gap: 15px;
+  /* Hamburger size fix */
+  .hamburger {
+    font-size: 1.8rem;
+    top: 16px;
+    right: 16px;
+  }
 
-        transition: right 0.4s ease-in-out;
-        z-index: 999;
-    }
+  /* Gift box fix */
+  .gift-box {
+    width: 240px;
+    height: 240px;
+  }
 
-    .nav-menu.active {
-        right: 0;                  /* ✅ right side se slide in */
-    }
+  .gift-box.open {
+    transform: rotateY(1800deg) rotateX(15deg) scale(0.95);
+  }
 
-    .nav-item {
-        width: 100%;
-    }
+  /* Modal scrolling fix */
+  .permission-modal {
+    align-items: flex-start;
+    overflow-y: auto;
+  }
 
-    .nav-link {
-        width: 100%;
-        justify-content: flex-start;
-        font-size: 1.1rem;
-    }
+  .permission-content {
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 20px 15px;
+  }
 
-    .hamburger {
-        position: relative;
-        z-index: 1001;
-    }
+  /* Permission buttons full width */
+  .permission-btn {
+    min-width: 100%;
+    font-size: 1.05rem;
+    padding: 14px;
+  }
+
+  /* Footer spacing fix */
+  .footer {
+    padding: 50px 0 30px;
+  }
+
 }

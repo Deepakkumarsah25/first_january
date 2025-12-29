@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&family=Great+Vibes&family=Sacramento&family=Playfair+Display:wght@700&family=Cinzel:wght@700&family=Parisienne&family=Amatic+SC:wght@700&family=WindSong:wght@500&family=Rouge+Script&family=Mr+De+Haviland&family=Qwitcher+Grypen:wght@700&family=Caveat:wght@700&family=Pacifico&family=Marck+Script&display=swap" rel="stylesheet">
    <link rel="stylesheet" href="css/gift.css">
+    
 </head>
 <body>
     <!-- Stars Background -->
@@ -14,7 +15,10 @@
     
     <!-- Celebration Effects -->
     <div class="celebration" id="celebration"></div>
-    
+     <audio id="backgroundMusic" loop preload="auto">
+        <source src="/songs/songs.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
     <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
@@ -85,7 +89,7 @@
             <div class="gift-box" id="giftBox">
                 <!-- Front of Gift Box -->
                 <div class="box-side box-front">
-                    <div class="gift-lock">
+                    <div class="gift-lock" id="giftLock">
                         <i class="fas fa-lock lock-icon"></i>
                         <div class="lock-keyhole"></div>
                     </div>
@@ -93,10 +97,10 @@
                         Your Gift Awaits
                     </h2>
                     <p style="color: white; font-size: 1.4rem; text-align: center;">
-                        Click to request permission to open
+                        Click the lock to open your gift
                     </p>
                     <p class="gift-instruction">
-                        Click the lock to begin
+                        Click the lock above
                     </p>
                 </div>
                 
@@ -228,11 +232,11 @@
                 Created with <span class="footer-heart">❤</span> for the most special person in my life
             </p>
             <p style="margin-bottom: 20px; font-size: 1.1rem; color: #ccccff;">
-                Happy New Year 2024! May our love continue to blossom like eternal roses.
+                Happy New Year 2026! May our love continue to blossom like eternal roses.
             </p>
             <div style="margin-top: 30px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
                 <p style="color: #9999ff; font-size: 1rem;">
-                    © 2024 Eternal Love Journey. All rights reserved.<br>
+                    © 2026 Eternal Love Journey. All rights reserved.<br>
                     Made with magic, love, and infinite affection
                 </p>
             </div>
@@ -246,6 +250,7 @@
         const starsContainer = document.getElementById('stars');
         const giftBg = document.getElementById('giftBg');
         const giftBox = document.getElementById('giftBox');
+        const giftLock = document.getElementById('giftLock');
         const permissionModal = document.getElementById('permissionModal');
         const yesBtn = document.getElementById('yesBtn');
         const noBtn = document.getElementById('noBtn');
@@ -386,15 +391,22 @@
             }
         }
 
-        // Show permission modal
+        // Show permission modal - FIXED FOR MOBILE
         function showPermissionModal() {
             permissionModal.classList.add('active');
+            document.body.classList.add('modal-open');
             document.body.style.overflow = 'hidden';
+            
+            // Scroll to top of modal for mobile
+            setTimeout(() => {
+                permissionModal.scrollTop = 0;
+            }, 100);
         }
 
         // Hide permission modal
         function hidePermissionModal() {
             permissionModal.classList.remove('active');
+            document.body.classList.remove('modal-open');
             document.body.style.overflow = 'auto';
         }
 
@@ -413,10 +425,15 @@
                 // Hide permission modal
                 hidePermissionModal();
                 
+                // Scroll gift box into view for mobile
+                setTimeout(() => {
+                    giftBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 500);
+                
                 // Play celebration sound if available
                 playCelebrationSound();
                 
-                // Show message
+                // Show message after delay
                 setTimeout(() => {
                     alert("🎉 Thank you for accepting my heart! This gift represents my eternal love for you. 💖");
                 }, 2000);
@@ -488,9 +505,18 @@
                 : '<i class="fas fa-bars"></i>';
         });
 
-        // Event Listeners
-        giftBox.addEventListener('click', () => {
+        // Event Listeners - PURANE CODE JAISE (Lock par click)
+        giftLock.addEventListener('click', (e) => {
+            e.stopPropagation(); // Yeh ensure karega ki sirf lock par click kaam kare
             if (!isGiftOpened) {
+                showPermissionModal();
+            }
+        });
+
+        // Gift box par bhi click event (optional - agar purane code mein poora box clickable tha)
+        giftBox.addEventListener('click', (e) => {
+            // Agar lock par click nahi kiya to bhi permission modal show karo
+            if (!isGiftOpened && e.target !== giftLock && !giftLock.contains(e.target)) {
                 showPermissionModal();
             }
         });
@@ -502,10 +528,10 @@
 
         noBtn.addEventListener('click', () => {
             hidePermissionModal();
-            // Make the gift box shake to indicate it's staying locked
-            giftBox.style.animation = 'none';
+            // Make the gift lock shake to indicate it's staying locked
+            giftLock.style.animation = 'none';
             setTimeout(() => {
-                giftBox.style.animation = 'giftFloat 8s infinite ease-in-out';
+                giftLock.style.animation = 'lockGlow 3s infinite alternate';
             }, 10);
             
             // Show a sweet message
@@ -517,6 +543,13 @@
         // Close modal when clicking outside
         permissionModal.addEventListener('click', (e) => {
             if (e.target === permissionModal) {
+                hidePermissionModal();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && permissionModal.classList.contains('active')) {
                 hidePermissionModal();
             }
         });
@@ -545,44 +578,58 @@
                 This gift requires your permission to open.
                 It contains heartfelt promises and eternal love.
                 
-                Click the gift box to begin the permission process.
+                Click the LOCK to begin the permission process.
                 ================================================
                 `);
             }, 1000);
         });
 
-        // Add CSS animations for confetti and hearts
-        const style = document.createElement('style');
-        style.textContent = `
-            @keyframes confettiFall {
-                0% {
-                    transform: translateY(-100px) rotate(0deg);
-                    opacity: 1;
-                }
-                100% {
-                    transform: translateY(100vh) rotate(720deg);
-                    opacity: 0;
-                }
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            // Close mobile menu on resize to desktop
+            if (window.innerWidth > 768 && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
             }
-            
-            @keyframes heartRise {
-                0% {
-                    transform: translateY(100vh) rotate(0deg);
-                    opacity: 0;
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    navMenu.classList.remove('active');
+                    hamburger.innerHTML = '<i class="fas fa-bars"></i>';
                 }
-                10% {
-                    opacity: 1;
-                }
-                90% {
-                    opacity: 1;
-                }
-                100% {
-                    transform: translateY(-100px) rotate(360deg);
-                    opacity: 0;
-                }
-            }
-        `;
-        document.head.appendChild(style);
+            });
+        });
+        let hasSongPlayed = false;
+
+yesBtn.addEventListener('click', () => {
+  hasPermission = true;
+  openGift();
+
+  // 🎵 SONG ONLY ONE TIME
+  if (!hasSongPlayed) {
+    const music = document.getElementById("backgroundMusic");
+    music.currentTime = 0;     // start from beginning
+    music.loop = false;        // safety
+    music.volume = 0.7;
+
+    music.play().then(() => {
+      hasSongPlayed = true;
+
+      // जब song खत्म हो जाए
+      music.onended = () => {
+        music.pause();
+        music.currentTime = 0;
+      };
+
+    }).catch(() => {
+      alert("Tap again to allow music 🎵");
+    });
+  }
+});
+
     </script>
 </body>
 </html>

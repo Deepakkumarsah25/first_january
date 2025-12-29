@@ -16,6 +16,9 @@
     <!-- Stars Background -->
     <div class="stars" id="stars"></div>
 
+    <!-- Timeline Overlay for Mobile -->
+    <div class="timeline-overlay" id="timelineOverlay"></div>
+
     <!-- Audio Element for Background Music -->
     <audio id="backgroundMusic" loop preload="auto">
         <source src="/songs/songs.mp3" type="audio/mpeg">
@@ -59,7 +62,7 @@
                 <li class="nav-item">
                     <a href="/promise" class="nav-link" data-route="promise">
                         <i class="fas fa-star nav-icon"></i>
-                        feedback
+                        Feedback
                     </a>
                 </li>
             </ul>
@@ -82,32 +85,30 @@
                 <div class="heart-divider-line"></div>
             </div>
 
-            <p style="font-size: 1.3rem; max-width: 800px; margin: 0 auto; color: #ccccff;">
+            <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto; color: #ccccff; padding: 0 15px;">
                 Watch as our paths cross and intertwine, just like our lives have become one beautiful story.
             </p>
         </div>
 
         <!-- Photo Cards Container -->
         <div class="cards-container">
-            Center Heart
+            <!-- Center Heart -->
             <div class="center-heart" id="centerHeart">
                 <i class="fas fa-heart"></i>
             </div>
 
             <!-- My Photo Card -->
             <div class="photo-card card-me" id="cardMe">
-
-                <img src="/assets/img2.jpeg" alt="My Photo" class="card-img">
+                <img src="/assets/img2.jpeg" alt="My Photo" class="card-img" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'">
                 <div class="card-content">
                     <h3 class="card-title">Me</h3>
                     <p class="card-subtitle">The one who found heaven in your eyes</p>
                 </div>
-            </div> -->
+            </div>
 
             <!-- Your Photo Card -->
             <div class="photo-card card-you" id="cardYou">
-
-                <img src="/assets/img1.jpeg" alt="Your Photo" class="card-img">
+                <img src="/assets/img1.jpeg" alt="Your Photo" class="card-img" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'">
                 <div class="card-content">
                     <h3 class="card-title">You</h3>
                     <p class="card-subtitle">My forever and always</p>
@@ -115,10 +116,9 @@
             </div>
         </div>
 
-        <!-- Memory Timeline -->
+        <!-- Memory Timeline - COMPLETELY REDESIGNED -->
         <div class="timeline-container">
-            <h2
-                style="text-align: center; font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: #ffcc00; margin-bottom: 60px;">
+            <h2 style="text-align: center; font-family: 'Great Vibes', cursive; font-size: 2.8rem; color: #ffcc00; margin-bottom: 40px; padding: 0 15px;">
                 Our Love Timeline
             </h2>
 
@@ -137,8 +137,7 @@
                     <i class="fas fa-heart"></i>
                     <div class="timeline-content">
                         <h4>First Date</h4>
-                        <p>That magical evening when we talked for hours and I fell completely in love with your smile.
-                        </p>
+                        <p>That magical evening when we talked for hours and I fell completely in love with your smile.</p>
                     </div>
                 </div>
 
@@ -179,7 +178,7 @@
         </div>
 
         <!-- Music Player -->
-        <div class="music-player" id="musicPlayer">
+        <div class="music-player" id="musicPlayer" style="display: none;">
             <div class="player-header">
                 <h3 class="player-title">Our Love Song</h3>
                 <button class="close-player" id="closePlayer">
@@ -203,7 +202,7 @@
                 </div>
             </div>
 
-            <div style="margin-top: 15px; color: #ccccff; font-size: 0.9rem; text-align: center;">
+            <div style="margin-top: 12px; color: #ccccff; font-size: 0.85rem; text-align: center;">
                 "Romantic Love Music" - Our theme song
             </div>
         </div>
@@ -214,15 +213,13 @@
         <div class="footer-content">
             <div class="footer-column">
                 <h3>Our Love Story</h3>
-                <p style="color: #ccccff; line-height: 1.8; font-size: 1.1rem; margin-bottom: 20px;">
-                    Every moment with you is a beautiful memory etched in my heart. This digital love letter is just a
-                    small token of my infinite affection for you.
+                <p style="color: #ccccff; line-height: 1.6; font-size: 1rem; margin-bottom: 15px;">
+                    Every moment with you is a beautiful memory etched in my heart. This digital love letter is just a small token of my infinite affection for you.
                 </p>
                 <div class="love-meter">
                     <div class="love-fill" id="loveFill"></div>
                 </div>
-                <p
-                    style="color: #ffcc00; font-family: 'Dancing Script', cursive; font-size: 1.5rem; text-align: center;">
+                <p style="color: #ffcc00; font-family: 'Dancing Script', cursive; font-size: 1.3rem; text-align: center;">
                     Love Level: Infinite
                 </p>
             </div>
@@ -231,13 +228,10 @@
                 <h3>Love Navigation</h3>
                 <ul class="footer-links">
                     <li><a href="/" data-route="home"><i class="fas fa-heartbeat"></i> Home & Love Letter</a></li>
-                    <li><a href="/journey" data-route="journey"><i class="fas fa-road"></i> Our Journey Together</a>
-                    </li>
+                    <li><a href="/journey" data-route="journey"><i class="fas fa-road"></i> Our Journey Together</a></li>
                     <li><a href="/gift" data-route="gift"><i class="fas fa-gift"></i> Your Special Gift</a></li>
-                    <li><a href="/memories" data-route="memories"><i class="fas fa-camera-retro"></i> Precious
-                            Memories</a></li>
-                    <li><a href="/promise" data-route="promise"><i class="fas fa-hand-holding-heart"></i> Feedback</a>
-                    </li>
+                    <li><a href="/memories" data-route="memories"><i class="fas fa-camera-retro"></i> Precious Memories</a></li>
+                    <li><a href="/promise" data-route="promise"><i class="fas fa-hand-holding-heart"></i> Feedback</a></li>
                 </ul>
             </div>
 
@@ -289,14 +283,14 @@
         </div>
 
         <div class="footer-bottom">
-            <p style="font-size: 1.3rem; margin-bottom: 20px;">
+            <p style="font-size: 1.2rem; margin-bottom: 15px;">
                 Created with <span class="footer-heart">❤</span> for the most special person in my life
             </p>
-            <p style="margin-bottom: 20px; font-size: 1.1rem; color: #ccccff;">
-                Happy New Year 2024! May our love continue to blossom like eternal roses.
+            <p style="margin-bottom: 15px; font-size: 1rem; color: #ccccff;">
+                Happy New Year 2026! May our love continue to blossom like eternal roses.
             </p>
-            <div style="margin-top: 30px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
-                <p style="color: #9999ff; font-size: 1rem;">
+            <div style="margin-top: 25px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p style="color: #9999ff; font-size: 0.9rem;">
                     © 2026 Eternal Love Journey. All rights reserved.<br>
                     Made with magic, love, and infinite affection
                 </p>
@@ -328,15 +322,19 @@
         const countdownHours = document.getElementById('hours');
         const countdownMinutes = document.getElementById('minutes');
         const countdownSeconds = document.getElementById('seconds');
+        const timelineMarkers = document.querySelectorAll('.timeline-marker');
+        const timelineContents = document.querySelectorAll('.timeline-content');
+        const timelineOverlay = document.getElementById('timelineOverlay');
 
         // State Variables
         let isCrossing = false;
         let isMusicPlaying = false;
         let isMusicPlayerVisible = false;
+        let activeTimelineMarker = null;
 
         // Create stars background
         function createStars() {
-            const starCount = 300;
+            const starCount = window.innerWidth < 768 ? 150 : 300;
 
             for (let i = 0; i < starCount; i++) {
                 const star = document.createElement('div');
@@ -361,7 +359,7 @@
 
         // Create floating hearts for journey section
         function createJourneyHearts() {
-            const heartCount = 80;
+            const heartCount = window.innerWidth < 768 ? 40 : 80;
             const hearts = ['❤', '💖', '💕', '💗', '💓', '💞', '💘', '💝'];
 
             for (let i = 0; i < heartCount; i++) {
@@ -370,7 +368,7 @@
                     heart.classList.add('journey-heart');
                     heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
 
-                    const size = 20 + Math.random() * 40;
+                    const size = window.innerWidth < 768 ? 15 + Math.random() * 20 : 20 + Math.random() * 40;
                     const left = Math.random() * 100;
                     const duration = 15 + Math.random() * 20;
                     const delay = Math.random() * 5;
@@ -405,7 +403,7 @@
                 startCrossingBtn.style.background = 'linear-gradient(135deg, #ff6600, #ffcc00)';
 
                 // Create heart burst from center
-                createHeartBurst(15,
+                createHeartBurst(10,
                     centerHeart.getBoundingClientRect().left + centerHeart.offsetWidth / 2,
                     centerHeart.getBoundingClientRect().top + centerHeart.offsetHeight / 2
                 );
@@ -427,11 +425,11 @@
         // Toggle music player visibility
         function toggleMusicPlayer() {
             if (!isMusicPlayerVisible) {
-                musicPlayer.classList.add('show');
+                musicPlayer.style.display = 'block';
                 isMusicPlayerVisible = true;
                 musicToggleBtn.innerHTML = '<i class="fas fa-volume-up"></i> Hide Music Player';
             } else {
-                musicPlayer.classList.remove('show');
+                musicPlayer.style.display = 'none';
                 isMusicPlayerVisible = false;
                 musicToggleBtn.innerHTML = '<i class="fas fa-music"></i> Show Music Player';
             }
@@ -473,10 +471,9 @@
             }
         }
 
-       function updateVolume() {
-    backgroundMusic.volume = volumeSlider.value / 100;
-}
-
+        function updateVolume() {
+            backgroundMusic.volume = volumeSlider.value / 100;
+        }
 
         // Create heart burst animation
         function createHeartBurst(count, originX, originY) {
@@ -486,22 +483,22 @@
                 setTimeout(() => {
                     const heart = document.createElement('div');
                     heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
-                    heart.style.position = 'absolute';
+                    heart.style.position = 'fixed';
                     heart.style.left = `${originX}px`;
                     heart.style.top = `${originY}px`;
-                    heart.style.fontSize = `${20 + Math.random() * 30}px`;
+                    heart.style.fontSize = `${15 + Math.random() * 25}px`;
                     heart.style.color = `hsl(${Math.random() * 360}, 100%, 70%)`;
                     heart.style.pointerEvents = 'none';
                     heart.style.zIndex = '1000';
                     heart.style.opacity = '0.8';
-                    heart.style.textShadow = '0 0 10px currentColor';
+                    heart.style.textShadow = '0 0 8px currentColor';
 
                     document.body.appendChild(heart);
 
                     // Random movement
                     const angle = Math.random() * Math.PI * 2;
-                    const distance = 100 + Math.random() * 200;
-                    const duration = 1000 + Math.random() * 1000;
+                    const distance = 80 + Math.random() * 150;
+                    const duration = 800 + Math.random() * 800;
 
                     const animation = heart.animate([
                         {
@@ -509,7 +506,7 @@
                             opacity: 0.8
                         },
                         {
-                            transform: `translate(${Math.cos(angle) * distance}px, ${Math.sin(angle) * distance}px) scale(1.5)`,
+                            transform: `translate(${Math.cos(angle) * distance}px, ${Math.sin(angle) * distance}px) scale(1.3)`,
                             opacity: 0
                         }
                     ], {
@@ -519,6 +516,50 @@
 
                     animation.onfinish = () => heart.remove();
                 }, i * 50);
+            }
+        }
+
+        // Timeline functions for mobile - COMPLETELY REDONE
+        function handleTimelineClick(marker) {
+            if (window.innerWidth <= 768) {
+                // Close any open timeline content
+                if (activeTimelineMarker && activeTimelineMarker !== marker) {
+                    activeTimelineMarker.classList.remove('active');
+                }
+                
+                // Toggle current marker
+                marker.classList.toggle('active');
+                
+                // Update active marker
+                if (marker.classList.contains('active')) {
+                    activeTimelineMarker = marker;
+                    // Show overlay
+                    timelineOverlay.classList.add('active');
+                } else {
+                    activeTimelineMarker = null;
+                    // Hide overlay
+                    timelineOverlay.classList.remove('active');
+                }
+                
+                // Close on overlay click
+                timelineOverlay.onclick = () => {
+                    if (activeTimelineMarker) {
+                        activeTimelineMarker.classList.remove('active');
+                        activeTimelineMarker = null;
+                    }
+                    timelineOverlay.classList.remove('active');
+                };
+                
+                // Close on content click (the × button)
+                const content = marker.querySelector('.timeline-content');
+                content.onclick = (e) => {
+                    if (e.target === content || e.target.tagName === 'H4' || e.target.tagName === 'P') {
+                        return;
+                    }
+                    marker.classList.remove('active');
+                    activeTimelineMarker = null;
+                    timelineOverlay.classList.remove('active');
+                };
             }
         }
 
@@ -553,15 +594,18 @@
         function activateCards() {
             setTimeout(() => {
                 cardMe.classList.add('active');
-            }, 500);
+            }, 300);
 
             setTimeout(() => {
                 cardYou.classList.add('active');
-            }, 1000);
+            }, 600);
 
-            setTimeout(() => {
-                startCrossing();
-            }, 2000);
+            // Auto start crossing on desktop
+            if (window.innerWidth > 991) {
+                setTimeout(() => {
+                    startCrossing();
+                }, 1500);
+            }
         }
 
         // Handle hamburger menu
@@ -572,12 +616,28 @@
                 : '<i class="fas fa-bars"></i>';
         });
 
+        // Close mobile menu when clicking a link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Timeline marker click events - UPDATED
+        timelineMarkers.forEach(marker => {
+            marker.addEventListener('click', (e) => {
+                e.stopPropagation();
+                handleTimelineClick(marker);
+            });
+        });
+
         // Event Listeners
         startCrossingBtn.addEventListener('click', startCrossing);
         stopCrossingBtn.addEventListener('click', stopCrossing);
         musicToggleBtn.addEventListener('click', toggleMusicPlayer);
         centerHeart.addEventListener('click', () => {
-            createHeartBurst(20,
+            createHeartBurst(15,
                 centerHeart.getBoundingClientRect().left + centerHeart.offsetWidth / 2,
                 centerHeart.getBoundingClientRect().top + centerHeart.offsetHeight / 2
             );
@@ -590,9 +650,13 @@
 
         // Handle image loading errors
         document.querySelectorAll('.card-img').forEach(img => {
-            img.onerror = function () {
-                // Fallback to placeholder image
-                this.src = 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=600';
+            img.onerror = function() {
+                // Fallback to Unsplash image
+                if (this.alt.includes('My Photo')) {
+                    this.src = 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80';
+                } else {
+                    this.src = 'https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80';
+                }
             };
         });
 
@@ -607,13 +671,11 @@
             // Try to play music automatically with user gesture
             musicToggleBtn.addEventListener('click', () => {
                 if (!isMusicPlaying) {
-                    playMusic();   // 🎵 PLAY
+                    playMusic();
                 } else {
-                    pauseMusic();  // ⏸ PAUSE
+                    pauseMusic();
                 }
             });
-
-
 
             // Update countdown every second
             setInterval(updateCountdown, 1000);
@@ -621,29 +683,34 @@
             // Replenish journey hearts periodically
             setInterval(() => {
                 createJourneyHearts();
-            }, 10000);
+            }, 15000);
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            // Update crossing animation based on screen size
+            if (window.innerWidth <= 991 && isCrossing) {
+                // On mobile, use different crossing animation
+                cardMe.classList.remove('crossing');
+                cardYou.classList.remove('crossing');
+                setTimeout(() => {
+                    if (isCrossing) {
+                        cardMe.classList.add('crossing');
+                        cardYou.classList.add('crossing');
+                    }
+                }, 50);
+            }
+            
+            // Close mobile timeline content on resize to desktop
+            if (window.innerWidth > 768 && activeTimelineMarker) {
+                activeTimelineMarker.classList.remove('active');
+                activeTimelineMarker = null;
+                timelineOverlay.classList.remove('active');
+            }
         });
 
         // Set initial volume
         updateVolume();
-
-        // Add CSS for fallback images
-        const style = document.createElement('style');
-        style.textContent = `
-            .card-img {
-                background: linear-gradient(45deg, #ff66cc, #ffcc00, #66ccff);
-                background-size: 400% 400%;
-                animation: gradientBG 5s ease infinite;
-            }
-            
-            @keyframes gradientBG {
-                0% { background-position: 0% 50%; }
-                50% { background-position: 100% 50%; }
-                100% { background-position: 0% 50%; }
-            }
-        `;
-        document.head.appendChild(style);
     </script>
 </body>
-
 </html>
